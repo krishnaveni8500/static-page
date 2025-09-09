@@ -1,0 +1,732 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    background-image: linear-gradient(to right, rgba(109, 179, 242, 0.6), rgba(12, 47, 77, 0.6)), url('images/download.png');
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    height: 100vh;
+
+
+  
+    
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;  
+   
+    
+}
+
+.edu{
+    display: flex;
+    margin-top: 50px;
+}
+
+.sec{
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.sec a{
+    text-decoration: none;
+    margin-left: 20px;
+    text-transform: capitalize;
+    font-size: 15px;
+    color: white;
+    width:0%;
+    height: 72px;
+    transition: 0.5s;
+}
+
+.sec a:hover::after{
+    width:100%;
+    cursor: pointer;
+
+}
+
+.mid{
+    text-align: center;
+    margin-top: 200px;
+}
+
+.mid h1{
+    font-size: 65px;
+    color:white;
+    text-transform: capitalize;
+}
+
+.mid p{
+    margin-top: 22px;
+    color:rgba(253, 249, 249, 0.993);
+    font-size: 14px;
+}
+
+.box{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.box a{
+    border:2px solid rgba(255, 255, 255, 0.966);
+    padding:8px 18px 8px;
+    text-decoration: none;
+    color:rgba(255, 255, 255, 0.966);
+}
+
+.box a:hover{
+    background-color: rgb(216, 71, 71);
+}
+
+.line{
+    border:1px solid white;
+    height: 1px;
+    width: 32px;
+    background-color: white;
+    margin-left: 645px; 
+
+}
+
+
+.lines{
+    border:1px solid white;
+    height: 1px;
+    width: 32px;
+    background-color: white;
+    margin-left: 843px; 
+}
+
+
+
+
+
+
+
+.main1{
+    height: 450px;
+}
+
+.new{
+    margin-top: 200px;
+}
+.course{
+    margin-top: 120px;
+    text-align: center;
+}
+
+.course h1{
+    font-size: 45px;
+}
+
+.course p{
+    margin-top: 5px;
+    color: silver;
+}
+
+.sections{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.mid1{
+    background-color:rgb(245, 213, 230);
+    text-align:center;
+    border:0px;
+    border-radius:3px;
+    height: 120px;
+    width:300px;
+    padding: 25px;
+    border-radius: 8px;
+    
+}
+
+.mid1 h3{
+    font-size: 20px;
+}
+
+.mid1 p{
+    color:rgba(255, 255, 255, 0.564);
+    margin-top: 25px;
+}
+
+.mid1:hover{
+    box-shadow:2px 4px 7px 7px rgba(245, 225, 225, 0.6);
+    cursor: pointer ;
+}
+
+
+.mid2{
+    background-color: rgb(245, 213, 230);
+    text-align:center;
+    border:0px;
+    border-radius:3px;
+    height: 120px;
+    width:300px;
+    padding: 25px;
+    margin-left: -390px;
+    margin-right: -390px;
+    border-radius: 8px;
+    
+    
+}
+
+.mid2:hover{
+    box-shadow:2px 4px 7px 7px rgba(245, 225, 225, 0.6);
+    cursor: pointer ;
+}
+
+.mid2 p{
+    color:rgba(255, 255, 255, 0.564);
+    margin-top: 25px;
+}
+
+
+
+
+
+
+
+.next{
+    height:680px;
+}
+
+
+.glo{
+    text-align: center;
+}
+
+
+.glo h1{
+    font-size: 45px;
+}
+
+.glo p{
+    margin-top: 5px;
+    color: silver;
+}
+
+.img{
+    text-align: center;
+}
+
+.i{
+    margin-left: 30px;
+    margin-top: 60px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+.again{
+    height: 530px;
+}
+
+.fac{
+    text-align: center;
+}
+
+
+.fac h1{
+    font-size: 45px;
+}
+
+.fac p{
+    margin-top: 5px;
+    color: silver;
+}
+
+.midd{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 255px;
+    
+}
+
+.s1{
+    border: 2px  solid white;
+    height: 300px;
+    width:250px;
+    margin-right: 85px;
+}
+
+.s1 img{
+    border-radius: 15px;
+}
+
+.s1 h3{
+    margin-top: 3px;
+    font-size: 16px;
+    font-family:Cambria;
+    
+}
+
+.s1 p{
+    margin-top: 6px;
+    color: silver;
+}
+
+
+.s2{
+    border: 2px  solid white;
+    height: 300px;
+    width:250px;
+    margin-right: 85px;
+}
+
+.s2 img{
+    border-radius: 15px;
+}
+
+
+.s2 h3{
+    margin-top: 3px;
+    font-size: 16px;
+    font-family:Cambria;
+    
+}
+
+.s2 p{
+    margin-top: 6px;
+    color: silver;
+}
+
+
+.s3{
+    border: 2px  solid white;
+    height: 300px;
+    width:250px;
+   
+}
+
+.s3 img{
+    border-radius: 15px;
+}
+
+.s3 h3{
+    margin-top: 3px;
+    font-size: 16px;
+    font-family:Cambria;
+    
+}
+
+.s3 p{
+    margin-top: 6px;
+    color: silver;
+}
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+.newsec{
+    height: 580px;
+}
+
+.section1{
+    text-align: center;
+    margin-top: 60px;
+}
+ 
+.section1 h1{
+    font-size: 45px;
+}
+
+.section1 p{
+    margin-top: 5px;
+    color: silver;
+}
+ 
+ 
+.review{
+    display: flex;
+    margin-left: 190px;
+    height: 500px;
+}
+
+
+.rev{
+    height:130px;
+    width: 500px;
+    background-color: rgb(245, 213, 230);
+    margin-left: 20px;
+    margin-top: 70px;
+    padding: 20px;
+    border-radius:10px;
+}
+
+.image img{
+    height: 25px;
+    width: 25px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    
+}
+
+.rev1{
+    margin-left: 41px;
+    margin-top: -27px;
+}
+.rev1 p{
+    display: inline;
+    color: silver;
+    
+}
+
+.rev1 h3{
+    margin-top: 8px;
+}
+
+
+.star{
+    margin-top: 8px;
+}
+.star img{
+    height:20px; 
+    width:20px;
+}
+ 
+ 
+ 
+ 
+ 
+.enroll{
+    margin-left: 150px;
+    background-image: linear-gradient(to right, rgba(21, 31, 40, 0.6), rgba(12, 47, 77, 0.6)), url('images/newcourse.png');
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;  
+    border-radius: 10px;
+    text-align: center;
+    padding: 120px 0;  
+    width: 80%;
+}
+
+.enroll h1{
+    color: white;
+    text-transform: capitalize;
+}
+
+
+#box{
+    text-align: center;
+    margin-top: 50px;
+}
+
+#box a{
+    border:2px solid rgba(255, 255, 255, 0.966);
+    padding:8px 18px 8px;
+    text-decoration: none;
+    color:rgba(255, 255, 255, 0.966);
+}
+
+#box a:hover{
+    background-color: rgb(216, 71, 71);
+}
+
+#line{
+    border:1px solid white;
+    height: 1px;
+    width: 32px;
+    background-color: white;
+    margin-left: 532px; 
+
+}
+
+
+#lines{
+    border:1px solid white;
+    height: 1px;
+    width: 32px;
+    background-color: white;
+    margin-left: 651px; 
+}
+
+ 
+ 
+.footer h3{
+    text-align: center;
+    margin-top: 120px;
+}
+ 
+.footer p{
+    margin-top: 30px;
+    color: silver;
+    text-align: center;
+}
+ 
+ 
+.icons{
+    text-align: center;
+    margin-top: 40px;
+}
+ 
+.icons i{
+    margin-left: 20px;
+    color:red;
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
